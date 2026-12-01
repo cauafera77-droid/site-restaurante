@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #bba483;
+    color: #000000;
+}
+
+header {
+    background-color: #362924;
+    color: rgb(107, 31, 31);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #df982f;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#inicio {
+    background: url("Life_Em-uma-rua-tranquila-no-bairro-Jardim-Paulistano-se-encontra-o-Tuju-um-dos-restaurantes-mais-lindos-do-mundo.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#inicio h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #c98b3c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+#cardapio {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#cardapio h2 {
+    color: #6b351e;
+    margin-bottom: 20px;
+}
+
+.container-pratos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.prato {
+    background-color: white;
+    width: 280px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.prato img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.prato h3 {
+    margin: 15px;
+    color: #6b351e;
+}
+
+.prato p {
+    margin: 10px;
+}
+
+.prato span {
+    color: #c98b3c;
+    font-weight: bold;
+}
+#sobre {
+    background-color: #f1e5d6;
+    padding: 40px;
+    text-align: center;
+}
+
+#sobre img {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#sobre h2 {
+    color: #6b351e;
+    margin-bottom: 15px;
+}
+
+#contato {
+    text-align: center;
+    padding: 40px;
+}
+
+#contato h2 {
+    color: #6b351e;
+    margin-bottom: 20px;
+}
+
+#contato p {
+    margin: 10px;
+}
+
+footer {
+    background-color: #352019;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
